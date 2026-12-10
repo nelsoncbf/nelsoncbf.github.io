@@ -1,559 +1,251 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Nelson Fonseca</title>
-    <meta name="description" content="Nelson Fonseca, Analista e Desenvolvedor de Sistemas.">
-    <meta name="keywords" content="Apresentação profissional do Desenvolvedor, Nelson Fonseca.">
-    <link rel="shortcut icon" href="favicon.ico">
-    <link rel="shortcut icon" href="static/images/favicons/n.png" type="image/x-icon">
-    <link rel="apple-touch-icon" href="static/images/favicons/n.png">
-    <link rel="apple-touch-icon-precomposed" href="static/images/favicons/n.png">
-    <!--CDN Font Awesome-->
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css"
-        integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
-    <!-- End Font Awesome-->
-    <link
-        href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,300,400,600,700,800%7COpen+Sans+Condensed:300&amp;subset=latin,cyrillic"
-        rel="stylesheet" type="text/css">
-    <link rel="stylesheet" href="static/css/screen.min.css">
-    <link rel="stylesheet" href="static/css/custom.min.css">
-    <script src="static/js/head.min.js"></script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nelson Fonseca · Engenheiro de Software Sênior e Tech Lead</title>
+  <meta name="description" content="Engenheiro de Software Sênior e Tech Lead na Mambo WiFi. Autenticação e infraestrutura de rede em escala, de ponta a ponta: backend, frontend e nuvem. Fundador da RoadBR.">
+  <meta name="author" content="Nelson Fonseca">
+  <meta name="theme-color" content="#4d6b3c">
+  <link rel="canonical" href="https://nelsoncbf.github.io/">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="static/images/favicons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="static/images/favicons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="static/images/favicons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Nelson Fonseca · Engenheiro de Software Sênior e Tech Lead">
+  <meta property="og:description" content="Autenticação e infraestrutura de rede em escala. Fundador da RoadBR.">
+  <meta property="og:url" content="https://nelsoncbf.github.io/">
+  <meta property="og:image" content="https://nelsoncbf.github.io/static/images/nelson.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="stylesheet" href="static/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nelson Fonseca",
+    "jobTitle": "Engenheiro de Software Sênior e Tech Lead",
+    "worksFor": { "@type": "Organization", "name": "Mambo WiFi", "url": "https://www.mambowifi.com/" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Campinas", "addressRegion": "SP", "addressCountry": "BR" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Centro Universitário Carioca" },
+    "url": "https://nelsoncbf.github.io/",
+    "sameAs": ["https://www.linkedin.com/in/nelson-fonseca-b068bab0/", "https://github.com/nelsoncbf", "https://roadbr.com"]
+  }
+  </script>
 </head>
+<body class="proj">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-<body>
-    <script>progressJs().setOptions({ overlayMode: true, theme: 'custom' }).start();
-        if (window.attachEvent) {
-            window.attachEvent('onload', function () { progressJs().end(); });
-        } else {
-            if (window.onload) {
-                var curronload = window.onload;
-                var newonload = function () {
-                    curronload();
-                    progressJs().end();
-                };
-                window.onload = newonload;
-            } else {
-                window.onload = function () { progressJs().end(); };
-            }
-        }</script><!-- Header-->
-    <header class="main-header">
-        <div class="first-nav">
-            <div class="container">
-                <nav class="first-nav__links">
-                    <ul>
-                        <li><a class="is-selected">Portfólio</a></li>
-                        <!--li><a href="https://github.com/nelsoncbf/site">Código-fonte</a></li-->
-                        <li><a href="https://github.com/website-templates/portfolio_one-page-template"></a></li>
-                    </ul>
-                </nav><a class="first-nav__navcontrol icon icon_menu js-navcontrol" href="#">Menu</a>
-            </div>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="mark" href="#inicio" aria-label="Nelson Fonseca, voltar ao início">NF</a>
+      <nav class="nav" aria-label="Seções">
+        <a href="#projetos">Projetos</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#formacao">Formação</a>
+        <a class="nav-wide" href="#competencias">Competências</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ── Abertura ───────────────────────────────────────────────────────── -->
+    <section class="hero" id="inicio">
+      <div class="wrap hero-in">
+        <img class="avatar" src="static/images/nelson.jpg" width="480" height="480" alt="Foto de Nelson Fonseca">
+        <div>
+          <p class="kicker">Campinas, SP · Remoto</p>
+          <h1>Nelson Fonseca</h1>
+          <p class="role">Engenheiro de Software Sênior · Tech Lead</p>
+          <p class="lead">Autenticação e infraestrutura de rede em escala. Trabalho de ponta a ponta, do backend e frontend à nuvem, e lidero tecnicamente o time de engenharia da Mambo WiFi.</p>
+          <div class="actions">
+            <a class="btn" href="https://www.linkedin.com/in/nelson-fonseca-b068bab0/" rel="me noopener">LinkedIn</a>
+            <a class="btn btn-ghost" href="https://github.com/nelsoncbf" rel="me noopener">GitHub</a>
+          </div>
         </div>
-        <div class="second-nav js-nav">
-            <div class="container"><a class="second-nav__logo"><span>NF</span></a>
-                <nav class="menu">
-                    <ul>
-                        <li><a class="js-link js-anchor is-selected" href="#home">Início</a></li>
-                        <li><a class="js-link js-anchor" href="#about">Sobre</a></li>
-                        <li><a class="js-link js-anchor" href="#experiencia">Experiência Profissional</a></li>
-                        <li><a class="js-link js-anchor" href="#curriculoAcademico">Currículo Acadêmico</a></li>
-                        <!-- li><a class="js-link js-anchor" href="#objetivoProfissional">Objetivo Profissional</a></li -->
-                        <li><a class="js-link js-anchor" href="#curiosidades">Curiosidades</a></li>
-                        <li><a class="js-link js-anchor" href="#contato">Contato</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </div>
-    </header><!-- Home section-->
-    <section class="home-section" id="home">
-        <div class="home-section__bg"></div>
-        <div class="home-section__overlay">
-            <div class="container">
-                <header class="home-section__header">
-                    <h1>Nelson Fonseca</h1>
-                    <h2>Analista e Desenvolvedor de Sistemas</h2>
-                </header>
-            </div>
-        </div>
+      </div>
+      <dl class="wrap facts">
+        <div><dt>+6 anos</dt><dd>na Mambo WiFi, de desenvolvedor a tech lead</dd></div>
+        <div><dt>3 plataformas</dt><dd>autorais em produção na RoadBR</dd></div>
+        <div><dt>AWS · OCI</dt><dd>Kubernetes, Docker e on-premises</dd></div>
+      </dl>
     </section>
-    <!-- Sobre -->
-    <section class="about-section" id="about">
-        <div class="container">
-            <div class="about-card">
-                <header class="about-card__header">
-                    <h2>Sobre</h2>
-                    <!-- <h4><i>"Carpe diem quam minimum credula postero."</i></h4> -->
-                </header>
-                <div class="about-card__info">
-                    <p id="recuo">
-                        🌟 <b>Perfil Profissional:</b>
-                    </p>
-                    <p>
-                        Nelson Fonseca, nascido em 30 de abril de 1988, carioca e cidadão brasileiro e português. Pai de Luísa 🦄, atualmente no ensino fundamental. Defendo o desenvolvimento pessoal através da superação de desafios profissionais, imersivo em minhas tarefas para alcançar a excelência. Valorizo momentos de descontração em equipe para criar um ambiente aconchegante, evitando tensões desnecessárias.
-                    </p>
-                    <br>
-                    </p>
-                    <p id="recuo">
-                        🎓 <b>Formação e Carreira:</b>
-                    </p>
-                    <p>
-                        Formado em Análise e Desenvolvimento de Sistemas pelo Centro Universitário Carioca. Desenvolvedor de Software Pleno na Mambo Wifi, lidando com demandas de backend, frontend e infraestrutura. Busco constantemente aprimorar habilidades para contribuir eficazmente no desenvolvimento de soluções inovadoras. Comprometido em agregar valor em todos os aspectos da jornada profissional.
-                    </p>
-                    <p class="about-card__info-status"><span>Status:</span> Feliz e motivado! <i class="fas fa-user-tie"></i>
-                    </p>
-                </div>
-            </div>
-        </div>
+
+    <!-- ── Projetos: estudos de caso (problema, solução, tecnologia) ───────── -->
+    <section class="section" id="projetos">
+      <div class="wrap">
+        <h2>O que eu construí</h2>
+        <p class="section-lead">Três produtos da RoadBR, do zero até a produção: problema, solução e tecnologia de cada um.</p>
+        <article class="case">
+          <div class="case-head"><p class="card-tag">Mobilidade</p><h3>RoadBR</h3><a class="card-link" href="https://roadbr.com">roadbr.com →</a></div>
+          <dl class="case-body"><div><dt>Problema</dt><dd>Motociclistas e motoristas sem um lugar simples para saber quanto o veículo custa de verdade, do combustível ao seguro.</dd></div><div><dt>Solução</dt><dd>Cada veículo, com marca e modelo, tem o próprio histórico de abastecimentos, por combustível e bandeira do posto, e de manutenções, revisões, serviços, acessórios, seguros e pedágios. Os relatórios mostram, por período e por veículo, quanto foi gasto em cada categoria e como o consumo evoluiu. Lembretes chegam por notificação push.</dd></div><div><dt>Viagens</dt><dd>Cada viagem registra o odômetro de saída e de chegada e as paradas pelo caminho, com cidade, estado e quilometragem. A rota aparece num mapa animado, junto com o calendário da viagem e o custo do trecho. Viagens e veículos podem virar perfis públicos para compartilhar.</dd></div><div><dt>Tecnologia</dt><dd>Flask · PostgreSQL · SQLAlchemy · Docker · Leaflet · Web Push · Login Google · app instalável e webview Android</dd></div></dl>
+        </article>
+        <article class="case">
+          <div class="case-head"><p class="card-tag">Finanças</p><h3>RoadBR Invest</h3><a class="card-link" href="https://invest.roadbr.com">invest.roadbr.com →</a></div>
+          <dl class="case-body"><div><dt>Problema</dt><dd>Carteira espalhada em corretoras, sem visão de rentabilidade real nem de quanto falta para a estratégia.</dd></div><div><dt>Solução</dt><dd>Lê a carteira no Investidor10, só para leitura, e cruza com cotações do Yahoo Finance e com CDI e IPCA do Banco Central. Reconstrói a rentabilidade real desde a primeira compra e compara cada ativo com o CDI. Mede o quanto falta para a carteira desejada e dá uma nota de 0 a 100 para onde aportar primeiro. Para cada ativo, dá um veredito de compra com valuation completo (Graham, Bazin, Gordon e checklist de 18 critérios). Também aponta riscos como concentração de renda, armadilhas de dividendos, ativos redundantes e meses com imposto sobre vendas.</dd></div><div><dt>Relatório diário</dt><dd>Toda manhã de dia útil, antes da abertura do mercado, chega por e-mail um relatório analítico resumido, baseado no fechamento do pregão anterior. Ele traz o veredito de cada ativo, médias móveis, RSI e faixa de 52 semanas, e um link para a análise completa. Cada pessoa escolhe se quer receber e em que horário.</dd></div><div><dt>Tecnologia</dt><dd>Python · Dash · SQLite · Docker · agendador e e-mail</dd></div></dl>
+        </article>
+        <article class="case">
+          <div class="case-head"><p class="card-tag">Eventos</p><h3>Evenstar</h3><a class="card-link" href="https://evenstar.roadbr.com">evenstar.roadbr.com →</a></div>
+          <dl class="case-body"><div><dt>Problema</dt><dd>Organizar um casamento com dezenas de famílias, mesas, presentes e músicas sem planilhas soltas nem grupos de mensagem.</dd></div><div><dt>Para os convidados</dt><dd>Cada família recebe um convite com QR code que abre a página dela, com locais, traje, roteiro do dia e mesa de cada pessoa, e permite confirmar a presença de todos num toque. Ali também ficam as listas de presentes com Pix, o mural de fotos e recados, os pedidos de música para o DJ e a Guerra das Folhas, um jogo com placar entre quem entrou e quem não entrou.</dd></div><div><dt>Para os noivos</dt><dd>Painel com etapas, tarefas, orçamento e linha do tempo. Inclui gestão de convidados e convites, a planta do salão com mesas arrastáveis e cartões de lugar prontos para imprimir. Os noivos também têm a árvore genealógica das famílias, a equipe com acessos separados e a liberação programada de cada recurso.</dd></div><div><dt>Tecnologia</dt><dd>Flask · SQLite · PWA instalável · notificações push · Canvas e Web Audio · testes automatizados · deploy pelo git com backup</dd></div></dl>
+        </article>
+      </div>
     </section>
-    <!-- Escolaridade -->
-    <section class="common-section">
-        <div class="container">
-            <header class="common-section__header">
-                <h2 id="experiencia">Experiência Profissional</h2>
+
+    <!-- ── Experiência ────────────────────────────────────────────────────── -->
+    <section class="section section-alt" id="experiencia">
+      <div class="wrap narrow">
+        <h2>Experiência</h2>
+        <ol class="timeline">
+          <li class="job">
+            <header>
+              <h3>Engenheiro de Software Sênior · Tech Lead <span>(Full-Stack & Operações)</span></h3>
+              <p class="org"><a href="https://www.mambowifi.com/">Mambo WiFi</a> · maio de 2019 – atual</p>
             </header>
-            <div class="grid-container">
-                <ul class="services services_advisory">
-                    <li class="services__item fas">
-                        <img height="60px" width="70px" class="logo-roadbr" src="https://www.roadbr.com/static/img/logo.svg">
-                        <!-- img height="60px" width="70px" class="logo-roadbr" src="https://www.roadbr.com/static/img/roadbr-grey.png" -->
-                        <h4>Fundador</h4>
-                        <p><i><b><a href="#">RoadBR</a></b> - setembro de 2022 até o momento.</i><br></b><br>
-
-                            <p id="recuo">
-                                <b>História da RoadBR:</b>
-                                <p>
-                                    A jornada da RoadBR teve início em setembro de 2022, impulsionada pela minha necessidade pessoal de gerenciar eficientemente os custos associados à minha paixão por motocicletas. Esses custos envolviam desde acessórios e combustível até pedágios, revisões e informações detalhadas sobre autonomia durante minhas viagens.
-                                </p>
-                                <p>
-                                    Com recursos limitados, ergui uma plataforma distribuída, composta por três microserviços, para atender a essa demanda específica. Além disso, desenvolvi um webview para Android, que pode ser baixado diretamente pela plataforma para proporcionar um acesso mais ágil e prático.
-                                </p>
-                                <p>
-                                    A construção da RoadBR envolveu a utilização de diversas ferramentas e tecnologias, resultando em uma solução completa e adaptável às necessidades do usuário. A plataforma representa não apenas a minha busca por eficiência no controle de gastos relacionados a motocicletas, mas também o desejo de compartilhar essa experiência com entusiastas e viajantes como você.
-                                </p>
-                                <p>
-                                    <b>🛠️ Tecnologias Utilizadas:</b><br>
-                                    <b>Back-end:</b> Jinja2, Flask, Flask-(Login, WTF e outros).<br>
-                                    <b>Front-end:</b> Materialize, JQuery, DataTable e AXIOS.<br>
-                                    <b>Database:</b> PostgreSQL<br>
-                                    <b>Servidores:</b> Oracle<br>
-                                    <b>Domínio:</b> GoDaddy<br>
-                                    <b>Infraestrutura:</b> Docker<br>
-                                </p>
-                            </p>
-                        </p>
-                    </li>
-                    <li class="services__item fas">
-                        <li class="services__item fas fa-laptop-code">
-                        <h4>Fundador</h4>
-                        <p><i><b><a href="#">DataCoffee</a></b> - setembro de 2020 até
-                                2021.</i><br></b><br>
-
-                            <p id="recuo">Fundada em setembro de 2020, a DataCoffee é uma plataforma de CRM focada em
-                                otimizar a gestão da informação para gerencia de atendimento ao cliente, receita, relatórios
-                                de ganhos e produtividade para pequenos consultórios Odontológicos, Médicos e Nutricionistas.<br><br>
-                                <b>🛠️ Tecnologias Utilizadas:</b><br>
-                                <b>Back-end:</b> Jinja2, Flask, Flask-(SQLAlchemy, Login, Blueprint, Manager, Script, WTF e outros).<br>
-                                <b>Front-end:</b> Bootstrap, JQuery, DataTable e outras bibliotecas JS.<br>
-                                <b>Database:</b> MariaDB.<br>
-                                <b>Servidores:</b><a href="https://aws.amazon.com/pt/"> Amazon Web Service</a><br>
-                                <b>Metodologia:</b> Ágil.<br>
-                                <b>Ferramentas:</b> Supervisor e GitHub.</p>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-laptop-code">
-                        <h4>Desenvolvedor Web - Estágio</h4>
-                        <p><i><b><a href="http://celeritech.biz/pt/a-empresa/">Celeritech</a></b> - agosto de 2018 à
-                                março de 2019.</i><br></b><br>
-
-                            <p id="recuo">Estágio em desenvolvimento de Web provendo novas soluções “web” para os
-                                clientes da empresa, suporte as ferramentas já existentes através dos documentos de
-                                elicitação de requisitos. Após disponibilizadas, as tarefas eram consumidas de forma
-                                auto gerenciável pela equipe, cobrindo o cenário de desenvolvimento e teste. As
-                                principais ferramentas existentes que realizávamos suporte eram desenvolvidas em Java,
-                                PHP
-                                e Angular. Já os novos projetos foram desenvolvidos com SpringBoot, Angular 7, AdminLTE
-                                3 rodando sobre contêiner do Docker.<br><br>
-                                <b>🛠️ Tecnologias Utilizadas:</b><br>
-                                <b>Front-end:</b> HTML5, CSS, JavaScript, Type Script, JSP, Angular e
-                                Bootstrap.<br>
-                                <b>Back-end:</b> PHP, Java, Hibernate e SpringBoot.<br>
-                                <b>Database:</b> MySQL, Oracle.<br>
-                                <b>Ferramentas:</b> Docker, <a href="https://br.atlassian.com/software/jira">Jira</a>,
-                                <a href="https://br.atlassian.com/software/confluence">Confluence</a>, GitLab,
-                                SharePoint e SharePoint Designer.<br>
-                                <b>Metodologia:</b> Scrum.</p>
-                        </p>
-                    </li>
-                    <li class="services__item far fa-building">
-                        <h4>Administrador de Cybercafé</h4>
-                        <p><i><b>Fênix Cybercafé</a></b> - setembro de 2007 à janeiro de 2010.</i><br><br>
-                            <p id="recuo">Com um trabalho informal como Técnico de Computadores, conheci um Cybercafé
-                                que após solicitar meus serviços, me ofereceu a oferta de sociedade. Me tornei
-                                administrador, assumindo toda a manutenção e gerência em troca de significativa
-                                participação dos lucros. Após ingressar na sociedade, reestruturei toda a rede física e
-                                lógica para otimizar o gerenciamento dos computadores, inseri jogos na para atrair novos
-                                clientes, realizei upgrade das máquinas, destacando-se na região pela qualidade do
-                                serviço.</p>
-                        </p>
-                    </li>
-                </ul>
-                <ul class="services services_pm">
-                    <li class="services__item fas">
-                    <img height="60px" width="70px" class="logo-mambo" src="https://user-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_630,w_1200,f_auto,q_auto/1623395/Logo_Mambo_2019_S%C3%B3_o_M_jbcly7.png">
-                    <!-- li class="services__item fas fa-laptop-code" -->
-                        <h4>Engenheiro de Software</h4>
-                        <p><i><b><a href="https://www.mambowifi.com/">Mambo Wifi</a></b> - maio de 2019 até
-                                o momento.</i><br></b><br>
-
-                            <p id="recuo">Mambo WiFi é uma plataforma que permite a qualquer empreendimento oferecer
-                                internet gratuita de alta qualidade ao público, gerando contrapartidas financeiras,
-                                multicanais para ativação de marcas e inteligência de negócios, com baixo atrito ao
-                                usuário, privilegiando sua experiência. Nesta empresa, atuo como desenvolvedor
-                                web
-                                back-end, front-end e suporte Nv.3. Atuando com inovação no
-                                setor de Hotspot Captive Portal para a grande gama de pontos wi-fi públicos do Brasil,
-                                provendo soluções inovadoras a nossos clientes, buscando uma experiência única para o
-                                cliente e usuário final, com grande diferenciais como multilinguagens e robustes em
-                                recursos de dashboard para o administrador dos Hotspots.<br><br>
-                                <b>🛠️ Tecnologias Utilizadas:</b><br>
-                                <b>Hawdware:</b> Controladoras e AP's como Mikrotik, Aruba, Mojo, Unifi, OpenMesh, Cisco, TP-Link...<br>
-                                <b>Ferramentas:</b> Trello, BitBucket, Jira, Confluence, OpenVPN, Nginx, Grafana, Zabbix.<br>
-                                <b>Back-end:</b> Flask, Django, PHP, GOlang e Java.<br>
-                                <b>Front-end:</b> Node, Ember, Electron.<br>
-                                <b>Database:</b> SQLite, MySQL, MongoDB, Redis, MariaDB, ElasticCache e Elastic Search.<br>
-                                <b>Metodologia:</b> Scrum.<br>
-                                <b>Virtualização:</b> Unifi Controll, Omada Controller, Radius Server e outros serviços.<br>
-                                <b>Ferramentas:</b> Docker, Gollum Wiki, Jira, Google Suite, GitHub, Bitbucket, Sentry, Argo, Kibana.<br>
-                                <b>Infraestrutura:</b> Kubernets, Docker, OCI e AWS.<br>
-                        </p>
-                    </li>
-                    <li class="services__item far fa-building">
-                        <h4>Analista de Implantação</h4>
-                        <p><i><b><a
-                                        href="https://www.linkedin.com/company/opengti---gestao-em-ti/about/">OpenGTI</a></b>
-                                - abril de 2017 à julho de 2018.</i><br><br>
-
-                            <p id="recuo">Atuei como Analista de Implantação para um sistema ERP em nuvem. A demanda se
-                                iniciava na negociação com o cliente de modo a entender as necessidades do comércio que
-                                ele deseja implantar o sistema, explicando sobre o funcionamento e que ele teria suas
-                                vendas realizadas 24h. Gerenciando de forma simples o fornecedor, estoque, relatórios,
-                                RH e qualquer outra necessidade, partir de um dispositivo conectado a internet.
-                                Posteriormente era feita a venda e se iniciava o processo de implantação, adequando as
-                                máquinas para o sistema e a capacitação todos os funcionários da empresa através de
-                                treinamentos ministrados por mim. Posteriormente se mantinha a mensalidade com suporte
-                                (24h). <br><br>
-                                <b>Produto:</b> ERP em Cloud da empresa <a href="https://newchoice.com.br/">New
-                                    Choice</a>.<br></p>
-                        </p>
-                    </li>
-                    <li class="services__item far fa-building">
-                        <h4>Infraestrutura - Estágio</h4>
-                        <p><i><b><a href="http://drogarianacoes.com.br/">Drogarias Nações</a></b> - setembro de 2016 à
-                                outubro de 2016.</i><br><br>
-
-                            <p id="recuo">Como meu primeiro estágio na área de tecnologia da informação, estagiei na
-                                rede de Drogarias Nações composta por 1 matriz localizada em bonsucesso e 5 filiais
-                                espalhadas pela cidade do Rio de Janeiro. Neste período fui responsável pela manutenção
-                                na rede VPN que conecta as lojas, assegurando o funcionamento dos seis servidores que
-                                disponibilizam serviços internos para cada loja (Impressão, faturamento, vendas de
-                                caixa, consultas de balcão, terminais de consulta de preço e outros).</p>
-                        </p>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </section>
-    <!-- Extra Curricular -->
-    <section class="common-section">
-        <div class="container">
-            <header class="common-section__header">
-                <h2 id="curriculoAcademico">Currículo Acadêmico</h2>
-                <h4>Escolaridade, cursos e experiências.</h4>
+            <p>Plataforma de Wi-Fi público e corporativo com Captive Portal, acesso seguro e monetização: mídia, ativação de marcas e inteligência de negócios.</p>
+            <ul>
+              <li><strong>Liderança técnica:</strong> defino arquitetura e padrões, reviso código, priorizo com produto e oriento o time no dia a dia e no desenvolvimento profissional.</li>
+              <li><strong>Engenharia:</strong> backend em Python (FastAPI, Flask, Django), Go, PHP (Symfony) e Node.js; frontend em Ember e React, com páginas renderizadas no servidor em Jinja e Twig.</li>
+              <li><strong>Redes e autenticação:</strong> integração com controladoras Mikrotik, Aruba, Mojo, UniFi, OpenMesh, Cisco, TP-Link e Ruckus via RADIUS. Também expando a plataforma para RaaS, Passpoint e offload de operadoras.</li>
+              <li><strong>Infraestrutura:</strong> AWS e OCI, com Kubernetes e Argo CD (GitOps), Docker e Nginx, e observabilidade com Grafana, Zabbix, Kiali e Kibana.</li>
+              <li><strong>Operações:</strong> gestão conjunta de incidentes críticos e da rotina com o time de operações.</li>
+            </ul>
+          </li>
+          <li class="job">
+            <header>
+              <h3>Fundador</h3>
+              <p class="org"><a href="https://roadbr.com">RoadBR</a> · setembro de 2022 – atual</p>
             </header>
-            <div class="grid-container">
-                <ul class="services services_advisory">
-                    <!-- li class="services__item fas fa-graduation-cap">
-                        <h4>Pós: Arquitetura de Software Distribuídos</h4>
-                        <p>
-                            <i><b><a href="https://www.pucminas.br/">Pontifícia Universidade Católica de Minas
-                                        Gerais</a></b><br><br>
-                                <b>Previsão de formatura:</b> (Trancada).</i>
-                        </p>
-                    </li -->
-                    <li class="services__item fas fa-graduation-cap">
-                        <h4>Análise e Desenvolvimento de Sistemas</h4>
-                        <p>
-                            <i><b><a href="https://unicarioca.edu.br/">Centro Universitário Carioca</a></b><br><br>
-                                <b>Concluído:</b> junho de 2019.</i>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-award col-md-12 col-sm-12">
-                        <h4>Go e Gin: criando API rest com simplicidade</h4>
-                        <p>
-                            <i><b><a href="https://cursos.alura.com.br/certificate/88f5d2aa-bc7f-4ed0-9005-92fed0b29327">Alura</a></b> - nov de 2022.<br><br>
-                                <font size="3%"><b>
-                                        Licença:</b> 88f5d2aa-bc7f-4ed0-9005-92fed0b29327</font>
-                            </i>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-award col-md-12 col-sm-12">
-                        <h4>Go: Crie uma Aplicação Web</h4>
-                        <p>
-                            <i><b><a href="https://cursos.alura.com.br/certificate/5c34201f-495a-45a7-bb3c-023c1d046561">Alura</a></b> - nov de 2022.<br><br>
-                                <font size="3%"><b>
-                                        Licença:</b> 5c34201f-495a-45a7-bb3c-023c1d046561</font>
-                            </i>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-award">
-                        <h4>Go: a linguagem do Google</h4>
-                        <p>
-                            <i><b><a href="https://cursos.alura.com.br/certificate/cba9ed1a-8e28-4aa7-9bab-417013453492">Alura</a></b> - out de 2022.<br><br>
-                                <font size="3%"><b>
-                                        Licença:</b> cba9ed1a-8e28-4aa7-9bab-417013453492</font>
-                            </i>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-award">
-                        <h4>HTML - Básico</h4>
-                        <p>
-                            <i><b><a href="https://www.ev.org.br/curso/informatica/desenvolvimento-web/html-basico?return=/cursos/informatica/desenvolvimento-web">Fundação
-                                        Bradesco</a></b> - abril de 2019.<br><br>
-                                <font size="3%"><b>
-                                        Licença:</b> 864458A0-E122-4AEA-BA17-DFC590D2FEF6</font>
-                            </i>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-award">
-                        <h4>Programando com Python</h4>
-                        <p>
-                            <i><b><a href="https://www.learncafe.com/certificados/localizar">Learncafe
-                                        - Cursos online</a></b> - junho de 2019.<br><br>
-                                <font size="3%"><b>
-                                        Licença:</b> 2968167.663314.33761</font>
-                            </i>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-award">
-                        <h4>Introdução ao JavaScript</h4>
-                        <p>
-                            <i><b><a href="https://www.ev.org.br/curso/informatica/desenvolvimento-web/introducao-ao-javascript?return=/cursos/informatica/desenvolvimento-web">Fundação
-                                        Bradesco</a></b> - abril de 2019.<br><br>
-                                <font size="3%"><b>
-                                        Licença:</b> 7ACE2F85-3AA8-46AE-9897-FAC8408A5EBA</font>
-                            </i>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-award">
-                        <h4>Inovando com CSS</h4>
-                        <p>
-                            <i><b><a href="https://www.ev.org.br/curso/informatica/desenvolvimento-web/inovando-com-css?return=/cursos/informatica/desenvolvimento-web">Fundação
-                                        Bradesco</a></b> - abril de 2019.<br><br>
-                                <font size="3%"><b>
-                                        Licença:</b> C220D267-07E4-4E7C-89CB-A748CF496856</font>
-                            </i>
-                        </p>
-                    </li>
-                </ul>
-                <ul class="services services_pm">
-                    <li class="services__item fas fa-award col-md-12 col-sm-12">
-                        <h4>Go: validações, testes e páginas HTML</h4>
-                        <p>
-                            <i><b><a href="https://cursos.alura.com.br/certificate/89285c0d-a743-40ee-8fce-31a0b7106ec5">Alura</a></b> - nov de 2022.<br><br>
-                                <font size="3%"><b>
-                                        Licença:</b> 89285c0d-a743-40ee-8fce-31a0b7106ec5</font>
-                            </i>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-award">
-                        <h4>Go: desenvolvendo uma API Rest</h4>
-                        <p>
-                            <i><b><a href="https://cursos.alura.com.br/certificate/7d281728-ac41-4ce5-b139-3af31f201a55">Alura</a></b> - nov de 2022.<br><br>
-                                <font size="3%"><b>
-                                        Licença:</b> 7d281728-ac41-4ce5-b139-3af31f201a55</font>
-                            </i>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-award">
-                        <h4>Go: Orientação a Objetos</h4>
-                        <p>
-                            <i><b><a href="https://cursos.alura.com.br/certificate/360bcc1d-72bc-44dc-ad05-278dd404952a">Alura</a></b> - out de 2022.<br><br>
-                                <font size="3%"><b>
-                                        Licença:</b> 360bcc1d-72bc-44dc-ad05-278dd404952a</font>
-                            </i>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-award">
-                        <h4>HTML - Avançado</h4>
-                        <p>
-                            <i><b><a href="https://www.ev.org.br/curso/informatica/desenvolvimento-web/html-avancado?return=/cursos/informatica/desenvolvimento-web">Fundação
-                                        Bradesco</a></b> - abril de 2019.<br><br>
-                                <font size="3%"><b>
-                                        Licença:</b> AEE15C02-93E6-464D-8EE0-602960435F81</font>
-                            </i>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-award">
-                        <h4>Fundamentos do Design Gráfico</h4>
-                        <p>
-                            <i><b><a href="https://www.ev.org.br/curso/informatica/desenvolvimento-web/fundamentos-do-design-grafico?return=/cursos/informatica/desenvolvimento-web">Fundação
-                                        Bradesco</a></b> - abril de 2019.<br><br>
-                                <font size="3%"><b>
-                                        Licença:</b> 2EE08933-9779-4D81-A816-F82AFA4A42AE</font>
-                            </i>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-globe-americas">
-                        <h4><a
-                                href="https://www.hackathon.com/event/smart-city-cloud-hackathon-openstack-rio-38066028516">Smart
-                                City Cloud Hackathon OpenStack Rio</a></h4>
-                        <p><i><b></b>Data do evento: 1 à 3 de dezembro de 2017.</i><br></b><br>
-                            <p id="recuo">O objetivo da <a href="https://pt.wikipedia.org/wiki/Hackathon">Hackathon</a>
-                                era desenvolver uma aplicação voltada a otimizar a
-                                fila do SUS, tornando ela mais dinâmica, passando pacientes para datas mais próximas
-                                caso surgisse uma desmarcação. A arquitetura disponível para as equipes de
-                                desenvolvimento era composta de um servidor com toda a estrutura OpenStack instalada,
-                                onde os grupos configurariam o ambiente dinamicamente de acordo com a necessidade. A
-                                Aplicação deveria atender às duas funções e consumir dados dos servidores da prefeitura,
-                                utilizando a seu favor todo o conceito do OpenStack.</p>
-                        </p>
-                    </li>
-                    <li class="services__item fas fa-award">
-                        <h4>Lógica de Programação</h4>
-                        <p>
-                            <i><b><a href="https://www.iped.com.br/certificado?numero=">​ Cursos iPED
-                                    </a></b> - agosto de 2015.<br><br>
-                                <font size="3%"><b>
-                                        Licença:</b> 513038</font>
-                            </i>
-                        </p>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </section>
-    <!-- Objetivo Profissional -->
-    <! --section class="about-section">
-        <!-- div class="advantages">
-            <! --h2 id="objetivoProfissional">Objetivo Profissional</h2>
-            <!-- blockquote><p>Maestria nas tecnologias absorvidas e autonomia para criaçao, em um ambiente saudável.</p></blockquote>
-        <!-- /div>
-    <!--/section>
-    <!-- Curiosidades -->
-    <section class="common-section">
-        <div class="container">
-            <header class="common-section__header">
-                <h2 id="curiosidades">Curiosidades</h2>
-                <h4></h4>
+            <p>Estúdio de produtos digitais para provar teses e validar conceitos. São três plataformas em produção, cada uma construída do zero, com deploy pelo git, testes automatizados e backup antes de cada atualização. Veja em <a href="#projetos">Projetos</a>.</p>
+          </li>
+          <li class="job">
+            <header>
+              <h3>Fundador</h3>
+              <p class="org">DataCoffee · setembro de 2020 – 2021</p>
             </header>
-            <div class="grid-container">
-                <ul class="process">
-                    <li class="process__step process__step_research">
-                        <div class="process__step-icon fas fa-book-reader is-active"></div>
-                    </li>
-                    <li class="process__step-info process__step-info_research is-active">
-                        <h3><span>Curiosidade 1</span> &mdash; Cursos Online</h3>
-                        <p id="recuo">No tempo livre costumo realizar cursos online dos mais diversos sites ou assuntos,
-                            para crescimento pessoal e profissional.
-                        </p>
-                    </li>
-                    <li class="process__step process__step_develop">
-                        <div class="process__step-icon fas fa-paint-brush"></div>
-                    </li>
-                    <li class="process__step-info process__step-info_develop">
-                        <h3><span>Curiosidade 2</span> &mdash; Artes</h3>
-                        <p id="recuo">Gosto de desenhar, pintar quadros e cheguei a ser tatuador por passatempo.
-                            Amo museus, trilhas em lugares arborizados para ficar em contato com a natureza.
-                        </p>
-                    </li>
-                    <li class="process__step process__step_deploy">
-                        <div class="process__step-icon fas fa-ring"></div>
-                    </li>
-                    <li class="process__step-info process__step-info_deploy">
-                        <h3><span>Curiosidade 3</span> &mdash; Fantasia</h3>
-                        <p id="recuo">Como grande fã do renomado escritor J.R.R Tolkien, admiro toda criação a partir dele,
-                            sejam filmes, livros, desenhos, jogos ou qualquer outra arte desse mundo maravilhoso.
-                        </p>
-                    </li>
-                    <li class="process__step process__step_deliver">
-                        <div class="process__step-icon fas fa-globe-americas"></div>
-                    </li>
-                    <li class="process__step-info process__step-info_deliver">
-                        <h3><span>Curiosidade 4</span> &mdash; Viajar</h3>
-                        <p id="recuo">De longe é um dos hobbies que mais gostoo. Subir em minha moto com uma pequena mala atrás, sem destino certo.
-                            Seja ao acordar em um sábado com vontade de pegar estrada ou planejado. Adoro conhecer novos lugares e a paz que a estrada me da.
-                            Apenas eu, a estrada, música e a natureza.
-                            
-                        </p>
-                    </li>
-                </ul>
-            </div>
-        </div>
+            <p>CRM para pequenos consultórios odontológicos, médicos e de nutrição: atendimento, receita, relatórios de ganhos e produtividade. Flask, MariaDB e AWS.</p>
+          </li>
+          <li class="job">
+            <header>
+              <h3>Desenvolvedor Web (estágio)</h3>
+              <p class="org">Celeritech · agosto de 2018 – março de 2019</p>
+            </header>
+            <p>Sustentação de sistemas em Java, PHP e Angular, e novos projetos em Spring Boot e Angular sobre Docker, em times Scrum.</p>
+          </li>
+          <li class="job">
+            <header>
+              <h3>Analista de Implantação</h3>
+              <p class="org">OpenGTI · abril de 2017 – julho de 2018</p>
+            </header>
+            <p>Implantação de ERP em nuvem: levantamento com o cliente, preparação das máquinas, treinamento das equipes e suporte contínuo.</p>
+          </li>
+          <li class="job job-compact">
+            <header>
+              <h3>Início de carreira</h3>
+              <p class="org">2007 – 2016</p>
+            </header>
+            <p>Estágio de infraestrutura nas Drogarias Nações (VPN entre seis lojas e servidores internos, 2016) e sócio-administrador do Fênix Cybercafé (rede, manutenção e gestão, 2007 – 2010).</p>
+          </li>
+        </ol>
+      </div>
     </section>
-    <!-- Contato -->
-    <div class="contacts-section" id="contato">
-        <div class="container">
-            <section class="contact-card">
-                <header class="contact-card__header">
-                    <h2>Informações de Contato</h2>
-                </header>
-                <div class="contact-info">
-                    <div class="contact-info__group">
-                        <div class="contact-info__additional">
-                            <p><b>O que é eficiência para você?</b></p>
-                            <p>Minha visão de eficiência é atender a demanda que nos é dada,
-                                com a qualidade acima da esperada e dentro do tempo estipulado.</p>
-                        </div>
-                        <div class="contact-info__vcard vcard">
-                            <h4 class="fn org">Nelson Fonseca - Desenvolvedor</h4>
-                            <p class="icon icon_location"><a class="adr js-anchor" href="#gmap"><span
-                                        class="country-name">Campinas</span>,&nbsp;<span class="locality">São Paulo</span></a></p>
-                            <p class="icon icon_mail"><a class="email"
-                                    href="mailto:ioannova@hotmail.com">ioannova@hotmail.com</a></p>
-                            <!-- p class="icon icon_phone"><a class="telefone"
-                                    href="tel:+5521999970039">+55-21-99997-0039</a>
-                        </p -->
-                            <!-- p class="far fa-file-pdf"><a class="curriculo"
-                                    href="https://docs.google.com/document/d/e/2PACX-1vR90YUuqPVz7tjBpJ6_XxfQYSyd4DkEwDxfoocVrxm1emf1IjjIUH_NeRK5eqxnLHdwsiO7Bo059VlL/pub">Currículo</a>
-                            </p -->
-                        </div>
-                        <ul class="contact-info__social">
-                            <!-- <li><a class="fab fa-facebook-f" rel="nofollow" href="#">Perfil do Facebook</a></li> -->
-                            <!-- <li><a class="icon icon_twi" rel="https://www.twitter.com/">My Twitter</a></li> -->
-                            <!-- <li><a class="icon icon_gplus" rel="https://plus.google.com/">I'm on Google+</a></li> -->
-                            <!-- <li><a class="icon icon_vk" rel="https://www.vk.com/">I'm in Vk</a></li> -->
-                            <li><a class="fab fa-linkedin-in" rel="nofollow"
-                                    href="https://www.linkedin.com/in/nelson-fonseca-b068bab0/">Perfil do Linkedin</a>
-                            </li>
-                            <li><a class="fab fa-instagram" rel="nofollow" href="https://instagram.com/_nlsf">Perfil
-                                    do Instagram</a></li>
-                            <li><a class="fab fa-github" rel="nofollow" href="https://github.com/nelsoncbf">Perfil do
-                                    GitHub</a>
-                            </li>
-                            <li><a class="fab fa-bitbucket" rel="nofollow"
-                                    href="https://bitbucket.org/nelsonfonseca/">Perfil do
-                                    Bitbucket</a>
-                            </li>
-                            <!-- <li><a class="icon icon_rss" rel="nofollow">RSS feed... maybe</a></li> -->
-                        </ul>
-                    </div>
-                </div>
-            </section>
+
+    <!-- ── Formação (por grau de importância) ─────────────────────────────── -->
+    <section class="section" id="formacao">
+      <div class="wrap narrow">
+        <h2>Formação</h2>
+
+        <h3 class="edu-level">Ensino superior</h3>
+        <article class="degree degree-current">
+          <span class="degree-badge" aria-hidden="true">📚</span>
+          <div>
+            <h4>Pós-graduação em Engenharia de Software <span class="degree-status">Em andamento</span></h4>
+            <p class="degree-org"><a href="https://www.pucminas.br/">PUC Minas</a> · iniciada em 2026</p>
+          </div>
+        </article>
+        <article class="degree">
+          <span class="degree-badge" aria-hidden="true">🎓</span>
+          <div>
+            <h4>Tecnólogo em Análise e Desenvolvimento de Sistemas</h4>
+            <p class="degree-org"><a href="https://unicarioca.edu.br/">Centro Universitário Carioca (UniCarioca)</a> · concluído em junho de 2019</p>
+            <p>Base em engenharia de software, banco de dados, redes e gestão de projetos.</p>
+          </div>
+        </article>
+
+        <article class="degree degree-minor">
+          <span class="degree-badge" aria-hidden="true">📘</span>
+          <div>
+            <h4>Pós-graduação em Arquitetura de Software Distribuído</h4>
+            <p class="degree-org"><a href="https://www.pucminas.br/">PUC Minas</a> · 2021 · trancada</p>
+          </div>
+        </article>
+
+        <h3 class="edu-level">Formação complementar</h3>
+        <article class="track">
+          <header>
+            <h4>Formação em Go</h4>
+            <p class="degree-org">Alura · outubro a novembro de 2022 · 6 cursos</p>
+          </header>
+          <ol class="track-list">
+            <li><a href="https://cursos.alura.com.br/certificate/cba9ed1a-8e28-4aa7-9bab-417013453492">Go: a linguagem do Google</a></li>
+            <li><a href="https://cursos.alura.com.br/certificate/360bcc1d-72bc-44dc-ad05-278dd404952a">Go: Orientação a Objetos</a></li>
+            <li><a href="https://cursos.alura.com.br/certificate/5c34201f-495a-45a7-bb3c-023c1d046561">Go: Crie uma Aplicação Web</a></li>
+            <li><a href="https://cursos.alura.com.br/certificate/7d281728-ac41-4ce5-b139-3af31f201a55">Go: desenvolvendo uma API Rest</a></li>
+            <li><a href="https://cursos.alura.com.br/certificate/89285c0d-a743-40ee-8fce-31a0b7106ec5">Go: validações, testes e páginas HTML</a></li>
+            <li><a href="https://cursos.alura.com.br/certificate/88f5d2aa-bc7f-4ed0-9005-92fed0b29327">Go e Gin: criando API REST com simplicidade</a></li>
+          </ol>
+          <p class="track-note">Cada curso abre o certificado verificável na Alura.</p>
+        </article>
+
+        <h3 class="edu-level">Eventos</h3>
+        <ul class="edu">
+          <li><strong><a href="https://www.hackathon.com/event/smart-city-cloud-hackathon-openstack-rio-38066028516">Smart City Cloud Hackathon OpenStack Rio</a></strong>
+            <span>dezembro de 2017 · aplicação para otimizar a fila do SUS, remarcando pacientes para datas mais próximas quando havia desmarcação, sobre uma nuvem OpenStack</span></li>
+        </ul>
+
+        <details class="edu-more">
+          <summary>Cursos livres</summary>
+          <ul class="edu">
+            <li><strong>Programando com Python</strong><span>Learncafe · junho de 2019</span></li>
+            <li><strong>HTML Básico e Avançado, Inovando com CSS, Introdução ao JavaScript, Fundamentos do Design Gráfico</strong><span>Fundação Bradesco · abril de 2019</span></li>
+            <li><strong>Lógica de Programação</strong><span>iPED · agosto de 2015</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- ── Competências ───────────────────────────────────────────────────── -->
+    <section class="section section-alt" id="competencias">
+      <div class="wrap">
+        <h2>Competências</h2>
+        <div class="skills">
+          <div><h3>Liderança</h3><p>Arquitetura · Code review · Padrões de engenharia · Mentoria · Gestão de incidentes</p></div>
+          <div><h3>Backend</h3><p>Python (FastAPI, Flask, Django) · Go · PHP (Symfony) · Node.js</p></div>
+          <div><h3>Frontend</h3><p>Ember · React · Jinja · Twig · PWA</p></div>
+          <div><h3>Redes e autenticação</h3><p>Captive Portal · RADIUS · Passpoint · RaaS · Mikrotik · Aruba · UniFi · Cisco · Ruckus</p></div>
+          <div><h3>Nuvem e infraestrutura</h3><p>AWS · OCI · Kubernetes · Argo CD · Docker · Nginx</p></div>
+          <div><h3>Dados e observabilidade</h3><p>PostgreSQL · MySQL/MariaDB · MongoDB · Redis · Elasticsearch · Grafana · Zabbix · Kibana</p></div>
         </div>
-        <div class="gmap" id="gmap"></div>
-    </div><!-- Footer-->
-    <footer class="main-footer">
-        <div class="container">
-            <p class="main-footer__copyright">&copy;&nbsp;<span>Nelson Fonseca</span></p><a
-                class="main-footer__gotop icon icon_gotop js-anchor" href="#home">To top!</a>
-            <p class="main-footer__links">Designed by&nbsp;<a href="http://orlovmax.com">Maxim Orlov</a></p>
+      </div>
+    </section>
+
+    <!-- ── Contato ────────────────────────────────────────────────────────── -->
+    <section class="section contact" id="contato">
+      <div class="wrap narrow center">
+        <h2>Vamos conversar</h2>
+        <p>Aberto a conversas sobre engenharia, liderança técnica, autenticação e redes.</p>
+        <div class="actions center">
+          <a class="btn" href="https://www.linkedin.com/in/nelson-fonseca-b068bab0/">Falar pelo LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/nelsoncbf">GitHub</a>
         </div>
-    </footer>
-    <script src="static/js/body.min.js"></script>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">© <span id="ano">2026</span> Nelson Fonseca · Campinas, SP</div>
+  </footer>
+  <script>document.getElementById("ano").textContent = new Date().getFullYear();</script>
 </body>
-
 </html>
